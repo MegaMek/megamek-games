@@ -33,13 +33,12 @@ List will be updated as servers are added, removed, and updated.
 |hells-horses.megamek.games   |2346|0.51.0|768M - Companies    |MegaMek Team|
 |blackhearts.megamek.games    |2346|0.51.0|768M - Companies    |MegaMek Team|
 |wolverines.megamek.games     |2346|0.51.0|768M - Companies    |MegaMek Team|
-|raliasraiders.ca |2823|0.51.0|2048M - Regimental? |[RR] Sierra Invenio|
-|raliasraiders.ca |3049|0.51.0|2048M - Regimental? |[RR] Sierra Invenio|
-|raliasraiders.ca |3057|0.51.0|2048M - Regimental? |[RR] Sierra Invenio|
-|raliasraiders.ca |3071|0.51.0|2048M - Regimental? |[RR] Sierra Invenio|
-|raliasraiders.ca |3151|0.51.0|2048M - Regimental? |[RR] Sierra Invenio|
-|raliasraiders.ca |2571|0.51.00.1|2048M - Regimental? |[RR] Sierra Invenio|
-|raliasraiders.ca |2825|0.51.00.1|2048M - Regimental? |[RR] Sierra Invenio|
+|raliasraiders.ca |2823|0.51.01.15|2048M - Regimental? |[RR] Sierra Invenio|
+|raliasraiders.ca |3049|0.51.01.15|2048M - Regimental? |[RR] Sierra Invenio|
+|raliasraiders.ca |3057|0.51.01.15|2048M - Regimental? |[RR] Sierra Invenio|
+|raliasraiders.ca |3071|0.51.01.15|2048M - Regimental? |[RR] Sierra Invenio|
+|raliasraiders.ca |3151|0.51.01.15|2048M - Regimental? |[RR] Sierra Invenio|
+
 
 ||||||
 |||*Deprecated Servers*|||
