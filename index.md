@@ -35,6 +35,17 @@ The Status column shows who is playing on the MegaMek Team servers right now, re
 |raliasraiders.ca |3057|0.51.01.15|2048M - Regimental? |[RR] Sierra Invenio|<span class="restart" data-utc="05:00" data-weekday="0">Sundays, 05:00 UTC</span>| |
 |raliasraiders.ca |3071|0.51.01.15|2048M - Regimental? |[RR] Sierra Invenio|<span class="restart" data-utc="05:00" data-weekday="0">Sundays, 05:00 UTC</span>| |
 |raliasraiders.ca |3151|0.51.01.15|2048M - Regimental? |[RR] Sierra Invenio|<span class="restart" data-utc="05:00" data-weekday="0">Sundays, 05:00 UTC</span>| |
+|[megamek.lynxx-it.de](https://megamek.lynxx-it.de/backup/2346/)                 |2346|0.51.01.15|2048M - Regimental |[Hutti (LynX-IT)](https://megamek.lynxx-it.de/)|Only if an update needs it (03:48 Germany time)| |
+|[megamek.lynxx-it.de](https://megamek.lynxx-it.de/backup/2348/)                 |2348|0.51.01.15|2048M - Regimental |[Hutti (LynX-IT)](https://megamek.lynxx-it.de/)|Only if an update needs it (03:48 Germany time)| |
+|[megamek.lynxx-it.de](https://megamek.lynxx-it.de/backup/2350/)                 |2350|0.51.01.15|2048M - Regimental |[Hutti (LynX-IT)](https://megamek.lynxx-it.de/)|Only if an update needs it (03:48 Germany time)| |
+|[megamek.lynxx-it.de](https://megamek.lynxx-it.de/backup/2352/)                 |2352|0.51.01.15|2048M - Regimental |[Hutti (LynX-IT)](https://megamek.lynxx-it.de/)|Only if an update needs it (03:48 Germany time)| |
+|[megamek.lynxx-it.de](https://megamek.lynxx-it.de/backup/2354/)                 |2354|0.51.01.15|2048M - Regimental |[Hutti (LynX-IT)](https://megamek.lynxx-it.de/)|Only if an update needs it (03:48 Germany time)| |
+|[megamek.lynxx-it.de](https://megamek.lynxx-it.de/backup/2356/)                 |2356|0.51.01.15|2048M - Regimental |[Hutti (LynX-IT)](https://megamek.lynxx-it.de/)|Only if an update needs it (03:48 Germany time)| |
+|[megamek.lynxx-it.de](https://megamek.lynxx-it.de/backup/2358/)                 |2358|0.51.01.15|2048M - Regimental |[Hutti (LynX-IT)](https://megamek.lynxx-it.de/)|Only if an update needs it (03:48 Germany time)| |
+|[megamek.lynxx-it.de](https://megamek.lynxx-it.de/backup/2360/)                 |2360|0.51.01.15|2048M - Regimental |[Hutti (LynX-IT)](https://megamek.lynxx-it.de/)|Only if an update needs it (03:48 Germany time)| |
+|[megamek.lynxx-it.de](https://megamek.lynxx-it.de/backup/2362/)                 |2362|0.51.01.15|2048M - Regimental |[Hutti (LynX-IT)](https://megamek.lynxx-it.de/)|Only if an update needs it (03:48 Germany time)| |
+|[megamek.lynxx-it.de](https://megamek.lynxx-it.de/backup/2364/)                 |2364|0.51.01.15|2048M - Regimental |[Hutti (LynX-IT)](https://megamek.lynxx-it.de/)|Only if an update needs it (03:48 Germany time)| |
+|[megamek.lynxx-it.de](https://megamek.lynxx-it.de/backup/2366/)                 |2366|0.51.01.15|2048M - Regimental |[Hutti (LynX-IT)](https://megamek.lynxx-it.de/)|Only if an update needs it (03:48 Germany time)| |
 |||*Experimental*|||||
 |||No public Experimental servers right now|||| |
 |||*Older releases: use that exact version*|||||
@@ -47,17 +58,6 @@ The Status column shows who is playing on the MegaMek Team servers right now, re
 |raliasraiders.ca |3062|0.51.0|2048M - Regimental? |[RR] Sierra Invenio|<span class="restart" data-utc="05:00" data-weekday="0">Sundays, 05:00 UTC</span>| |
 |raliasraiders.ca |3067|0.51.0|2048M - Regimental? |[RR] Sierra Invenio|<span class="restart" data-utc="05:00" data-weekday="0">Sundays, 05:00 UTC</span>| |
 |raliasraiders.ca |3081|0.51.0|2048M - Regimental? |[RR] Sierra Invenio|<span class="restart" data-utc="05:00" data-weekday="0">Sundays, 05:00 UTC</span>| |
-|[megamek.lynxx-it.de](https://megamek.lynxx-it.de/backup/2346/)                 |2346|0.51.0|2048M - Regimental |Hutti (LynX-IT)| | |
-|[megamek.lynxx-it.de](https://megamek.lynxx-it.de/backup/2348/)                 |2348|0.51.0|2048M - Regimental |Hutti (LynX-IT)| | |
-|[megamek.lynxx-it.de](https://megamek.lynxx-it.de/backup/2350/)                 |2350|0.51.0|2048M - Regimental |Hutti (LynX-IT)| | |
-|[megamek.lynxx-it.de](https://megamek.lynxx-it.de/backup/2352/)                 |2352|0.51.0|2048M - Regimental |Hutti (LynX-IT)| | |
-|[megamek.lynxx-it.de](https://megamek.lynxx-it.de/backup/2354/)                 |2354|0.51.0|2048M - Regimental |Hutti (LynX-IT)| | |
-|[megamek.lynxx-it.de](https://megamek.lynxx-it.de/backup/2356/)                 |2356|0.51.0|2048M - Regimental |Hutti (LynX-IT)| | |
-|[megamek.lynxx-it.de](https://megamek.lynxx-it.de/backup/2358/)                 |2358|0.51.0|2048M - Regimental |Hutti (LynX-IT)| | |
-|[megamek.lynxx-it.de](https://megamek.lynxx-it.de/backup/2360/)                 |2360|0.51.0|2048M - Regimental |Hutti (LynX-IT)| | |
-|[megamek.lynxx-it.de](https://megamek.lynxx-it.de/backup/2362/)                 |2362|0.51.0|2048M - Regimental |Hutti (LynX-IT)| | |
-|[megamek.lynxx-it.de](https://megamek.lynxx-it.de/backup/2364/)                 |2364|0.51.0|2048M - Regimental |Hutti (LynX-IT)| | |
-|[megamek.lynxx-it.de](https://megamek.lynxx-it.de/backup/2366/)                 |2366|0.51.0|2048M - Regimental |Hutti (LynX-IT)| | |
 
 ## Saved Games
 
