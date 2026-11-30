@@ -14,36 +14,16 @@ at its [Repository](https://github.com/MegaMek/megamek-games).
 These servers are provided for the public to use. You MUST use the same version posted to prevent errors from game play.
 List will be updated as servers are added, removed, and updated.
 
+Core is the release for most players; Experimental is the weekly test release. See the
+[MegaMek Launcher post](https://megamek.org/2026/11/02/Feature-Highlight-The-MegaMek-Launcher.html) for how the two work.
+
 The Restarts column shows when each server next restarts, in your local time. The MegaMek Team servers
 restart daily, but only when nobody is connected; a game in progress is never cut off.
 
 |Server Name|Port Number|Version|Game Size|Provided By|Restarts|
 |:------|:-----:|:--------:|:--:|-------:|:--:|
-|||*Milestone*||||
-|[sldf.megamek.games](https://sldf.megamek.games/backup/)           |2346|0.51.01.15 (Core)|768M - Companies    |MegaMek Team|<span class="restart" data-utc="09:00">Daily, 09:00 UTC</span>|
-|raliasraiders.ca |2830|0.51.0 (Milestone)|2048M - Regimental? |[RR] Sierra Invenio|<span class="restart" data-utc="05:00" data-weekday="0">Sundays, 05:00 UTC</span>|
-|raliasraiders.ca |2866|0.51.0 (Milestone)|2048M - Regimental? |[RR] Sierra Invenio|<span class="restart" data-utc="05:00" data-weekday="0">Sundays, 05:00 UTC</span>|
-|raliasraiders.ca |3028|0.51.0 (Milestone)|2048M - Regimental? |[RR] Sierra Invenio|<span class="restart" data-utc="05:00" data-weekday="0">Sundays, 05:00 UTC</span>|
-|raliasraiders.ca |3039|0.51.0 (Milestone)|2048M - Regimental? |[RR] Sierra Invenio|<span class="restart" data-utc="05:00" data-weekday="0">Sundays, 05:00 UTC</span>|
-|raliasraiders.ca |3052|0.51.0 (Milestone)|2048M - Regimental? |[RR] Sierra Invenio|<span class="restart" data-utc="05:00" data-weekday="0">Sundays, 05:00 UTC</span>|
-|raliasraiders.ca |3058|0.51.0 (Milestone)|2048M - Regimental? |[RR] Sierra Invenio|<span class="restart" data-utc="05:00" data-weekday="0">Sundays, 05:00 UTC</span>|
-|raliasraiders.ca |3062|0.51.0 (Milestone)|2048M - Regimental? |[RR] Sierra Invenio|<span class="restart" data-utc="05:00" data-weekday="0">Sundays, 05:00 UTC</span>|
-|raliasraiders.ca |3067|0.51.0 (Milestone)|2048M - Regimental? |[RR] Sierra Invenio|<span class="restart" data-utc="05:00" data-weekday="0">Sundays, 05:00 UTC</span>|
-|raliasraiders.ca |3081|0.51.0 (Milestone)|2048M - Regimental? |[RR] Sierra Invenio|<span class="restart" data-utc="05:00" data-weekday="0">Sundays, 05:00 UTC</span>|
-|[megamek.lynxx-it.de](https://megamek.lynxx-it.de/backup/2346/)                 |2346|0.51.0 (Milestone)|2048M - Regimental |Hutti (LynX-IT)| |
-|[megamek.lynxx-it.de](https://megamek.lynxx-it.de/backup/2348/)                 |2348|0.51.0 (Milestone)|2048M - Regimental |Hutti (LynX-IT)| |
-|[megamek.lynxx-it.de](https://megamek.lynxx-it.de/backup/2350/)                 |2350|0.51.0 (Milestone)|2048M - Regimental |Hutti (LynX-IT)| |
-|[megamek.lynxx-it.de](https://megamek.lynxx-it.de/backup/2352/)                 |2352|0.51.0 (Milestone)|2048M - Regimental |Hutti (LynX-IT)| |
-|[megamek.lynxx-it.de](https://megamek.lynxx-it.de/backup/2354/)                 |2354|0.51.0 (Milestone)|2048M - Regimental |Hutti (LynX-IT)| |
-|[megamek.lynxx-it.de](https://megamek.lynxx-it.de/backup/2356/)                 |2356|0.51.0 (Milestone)|2048M - Regimental |Hutti (LynX-IT)| |
-|[megamek.lynxx-it.de](https://megamek.lynxx-it.de/backup/2358/)                 |2358|0.51.0 (Milestone)|2048M - Regimental |Hutti (LynX-IT)| |
-|[megamek.lynxx-it.de](https://megamek.lynxx-it.de/backup/2360/)                 |2360|0.51.0 (Milestone)|2048M - Regimental |Hutti (LynX-IT)| |
-|[megamek.lynxx-it.de](https://megamek.lynxx-it.de/backup/2362/)                 |2362|0.51.0 (Milestone)|2048M - Regimental |Hutti (LynX-IT)| |
-|[megamek.lynxx-it.de](https://megamek.lynxx-it.de/backup/2364/)                 |2364|0.51.0 (Milestone)|2048M - Regimental |Hutti (LynX-IT)| |
-|[megamek.lynxx-it.de](https://megamek.lynxx-it.de/backup/2366/)                 |2366|0.51.0 (Milestone)|2048M - Regimental |Hutti (LynX-IT)| |
-
-|||||||
-|||*Development*||||
+|||*Core*||||
+|[sldf.megamek.games](https://sldf.megamek.games/backup/)           |2346|0.51.01.15|768M - Companies    |MegaMek Team|<span class="restart" data-utc="09:00">Daily, 09:00 UTC</span>|
 |[hells-horses.megamek.games](https://hells-horses.megamek.games/backup/)   |2346|0.51.01.15|768M - Companies    |MegaMek Team|<span class="restart" data-utc="09:00">Daily, 09:00 UTC</span>|
 |[blackhearts.megamek.games](https://blackhearts.megamek.games/backup/)    |2346|0.51.01.15|768M - Companies    |MegaMek Team|<span class="restart" data-utc="09:00">Daily, 09:00 UTC</span>|
 |[wolverines.megamek.games](https://wolverines.megamek.games/backup/)     |2346|0.51.01.15|768M - Companies    |MegaMek Team|<span class="restart" data-utc="09:00">Daily, 09:00 UTC</span>|
@@ -52,6 +32,29 @@ restart daily, but only when nobody is connected; a game in progress is never cu
 |raliasraiders.ca |3057|0.51.01.15|2048M - Regimental? |[RR] Sierra Invenio|<span class="restart" data-utc="05:00" data-weekday="0">Sundays, 05:00 UTC</span>|
 |raliasraiders.ca |3071|0.51.01.15|2048M - Regimental? |[RR] Sierra Invenio|<span class="restart" data-utc="05:00" data-weekday="0">Sundays, 05:00 UTC</span>|
 |raliasraiders.ca |3151|0.51.01.15|2048M - Regimental? |[RR] Sierra Invenio|<span class="restart" data-utc="05:00" data-weekday="0">Sundays, 05:00 UTC</span>|
+|||*Experimental*||||
+|||No public Experimental servers right now||||
+|||*Older releases: use that exact version*||||
+|raliasraiders.ca |2830|0.51.0|2048M - Regimental? |[RR] Sierra Invenio|<span class="restart" data-utc="05:00" data-weekday="0">Sundays, 05:00 UTC</span>|
+|raliasraiders.ca |2866|0.51.0|2048M - Regimental? |[RR] Sierra Invenio|<span class="restart" data-utc="05:00" data-weekday="0">Sundays, 05:00 UTC</span>|
+|raliasraiders.ca |3028|0.51.0|2048M - Regimental? |[RR] Sierra Invenio|<span class="restart" data-utc="05:00" data-weekday="0">Sundays, 05:00 UTC</span>|
+|raliasraiders.ca |3039|0.51.0|2048M - Regimental? |[RR] Sierra Invenio|<span class="restart" data-utc="05:00" data-weekday="0">Sundays, 05:00 UTC</span>|
+|raliasraiders.ca |3052|0.51.0|2048M - Regimental? |[RR] Sierra Invenio|<span class="restart" data-utc="05:00" data-weekday="0">Sundays, 05:00 UTC</span>|
+|raliasraiders.ca |3058|0.51.0|2048M - Regimental? |[RR] Sierra Invenio|<span class="restart" data-utc="05:00" data-weekday="0">Sundays, 05:00 UTC</span>|
+|raliasraiders.ca |3062|0.51.0|2048M - Regimental? |[RR] Sierra Invenio|<span class="restart" data-utc="05:00" data-weekday="0">Sundays, 05:00 UTC</span>|
+|raliasraiders.ca |3067|0.51.0|2048M - Regimental? |[RR] Sierra Invenio|<span class="restart" data-utc="05:00" data-weekday="0">Sundays, 05:00 UTC</span>|
+|raliasraiders.ca |3081|0.51.0|2048M - Regimental? |[RR] Sierra Invenio|<span class="restart" data-utc="05:00" data-weekday="0">Sundays, 05:00 UTC</span>|
+|[megamek.lynxx-it.de](https://megamek.lynxx-it.de/backup/2346/)                 |2346|0.51.0|2048M - Regimental |Hutti (LynX-IT)| |
+|[megamek.lynxx-it.de](https://megamek.lynxx-it.de/backup/2348/)                 |2348|0.51.0|2048M - Regimental |Hutti (LynX-IT)| |
+|[megamek.lynxx-it.de](https://megamek.lynxx-it.de/backup/2350/)                 |2350|0.51.0|2048M - Regimental |Hutti (LynX-IT)| |
+|[megamek.lynxx-it.de](https://megamek.lynxx-it.de/backup/2352/)                 |2352|0.51.0|2048M - Regimental |Hutti (LynX-IT)| |
+|[megamek.lynxx-it.de](https://megamek.lynxx-it.de/backup/2354/)                 |2354|0.51.0|2048M - Regimental |Hutti (LynX-IT)| |
+|[megamek.lynxx-it.de](https://megamek.lynxx-it.de/backup/2356/)                 |2356|0.51.0|2048M - Regimental |Hutti (LynX-IT)| |
+|[megamek.lynxx-it.de](https://megamek.lynxx-it.de/backup/2358/)                 |2358|0.51.0|2048M - Regimental |Hutti (LynX-IT)| |
+|[megamek.lynxx-it.de](https://megamek.lynxx-it.de/backup/2360/)                 |2360|0.51.0|2048M - Regimental |Hutti (LynX-IT)| |
+|[megamek.lynxx-it.de](https://megamek.lynxx-it.de/backup/2362/)                 |2362|0.51.0|2048M - Regimental |Hutti (LynX-IT)| |
+|[megamek.lynxx-it.de](https://megamek.lynxx-it.de/backup/2364/)                 |2364|0.51.0|2048M - Regimental |Hutti (LynX-IT)| |
+|[megamek.lynxx-it.de](https://megamek.lynxx-it.de/backup/2366/)                 |2366|0.51.0|2048M - Regimental |Hutti (LynX-IT)| |
 
 ## Saved Games
 
