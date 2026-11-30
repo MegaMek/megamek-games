@@ -45,16 +45,16 @@ The Status column shows who is playing on the MegaMek Team servers right now, re
 |[megamek.lynxx-it.de](https://megamek.lynxx-it.de/backup/2364/)                 |2364|0.51.0 (Milestone)|2048M - Regimental |Hutti (LynX-IT)| | |
 |[megamek.lynxx-it.de](https://megamek.lynxx-it.de/backup/2366/)                 |2366|0.51.0 (Milestone)|2048M - Regimental |Hutti (LynX-IT)| | |
 
-|||||||
-|||*Development*||||
-|[hells-horses.megamek.games](https://hells-horses.megamek.games/backup/)   |2346|0.51.01.15|768M - Companies    |MegaMek Team|<span class="restart" data-utc="09:00">Daily, 09:00 UTC</span>|
-|[blackhearts.megamek.games](https://blackhearts.megamek.games/backup/)    |2346|0.51.01.15|768M - Companies    |MegaMek Team|<span class="restart" data-utc="09:00">Daily, 09:00 UTC</span>|
-|[wolverines.megamek.games](https://wolverines.megamek.games/backup/)     |2346|0.51.01.15|768M - Companies    |MegaMek Team|<span class="restart" data-utc="09:00">Daily, 09:00 UTC</span>|
-|raliasraiders.ca |2823|0.51.01.15|2048M - Regimental? |[RR] Sierra Invenio|<span class="restart" data-utc="05:00" data-weekday="0">Sundays, 05:00 UTC</span>|
-|raliasraiders.ca |3049|0.51.01.15|2048M - Regimental? |[RR] Sierra Invenio|<span class="restart" data-utc="05:00" data-weekday="0">Sundays, 05:00 UTC</span>|
-|raliasraiders.ca |3057|0.51.01.15|2048M - Regimental? |[RR] Sierra Invenio|<span class="restart" data-utc="05:00" data-weekday="0">Sundays, 05:00 UTC</span>|
-|raliasraiders.ca |3071|0.51.01.15|2048M - Regimental? |[RR] Sierra Invenio|<span class="restart" data-utc="05:00" data-weekday="0">Sundays, 05:00 UTC</span>|
-|raliasraiders.ca |3151|0.51.01.15|2048M - Regimental? |[RR] Sierra Invenio|<span class="restart" data-utc="05:00" data-weekday="0">Sundays, 05:00 UTC</span>|
+||||||||
+|||*Development*|||||
+|[hells-horses.megamek.games](https://hells-horses.megamek.games/backup/)   |2346|0.51.01.15|768M - Companies    |MegaMek Team|<span class="restart" data-utc="09:00">Daily, 09:00 UTC</span>|<span class="server-status" data-status-url="https://hells-horses.megamek.games/status">Checking</span>|
+|[blackhearts.megamek.games](https://blackhearts.megamek.games/backup/)    |2346|0.51.01.15|768M - Companies    |MegaMek Team|<span class="restart" data-utc="09:00">Daily, 09:00 UTC</span>|<span class="server-status" data-status-url="https://blackhearts.megamek.games/status">Checking</span>|
+|[wolverines.megamek.games](https://wolverines.megamek.games/backup/)     |2346|0.51.01.15|768M - Companies    |MegaMek Team|<span class="restart" data-utc="09:00">Daily, 09:00 UTC</span>|<span class="server-status" data-status-url="https://wolverines.megamek.games/status">Checking</span>|
+|raliasraiders.ca |2823|0.51.01.15|2048M - Regimental? |[RR] Sierra Invenio|<span class="restart" data-utc="05:00" data-weekday="0">Sundays, 05:00 UTC</span>| |
+|raliasraiders.ca |3049|0.51.01.15|2048M - Regimental? |[RR] Sierra Invenio|<span class="restart" data-utc="05:00" data-weekday="0">Sundays, 05:00 UTC</span>| |
+|raliasraiders.ca |3057|0.51.01.15|2048M - Regimental? |[RR] Sierra Invenio|<span class="restart" data-utc="05:00" data-weekday="0">Sundays, 05:00 UTC</span>| |
+|raliasraiders.ca |3071|0.51.01.15|2048M - Regimental? |[RR] Sierra Invenio|<span class="restart" data-utc="05:00" data-weekday="0">Sundays, 05:00 UTC</span>| |
+|raliasraiders.ca |3151|0.51.01.15|2048M - Regimental? |[RR] Sierra Invenio|<span class="restart" data-utc="05:00" data-weekday="0">Sundays, 05:00 UTC</span>| |
 
 ## Saved Games
 
