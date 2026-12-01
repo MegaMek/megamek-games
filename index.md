@@ -41,8 +41,8 @@ The Status column shows who is playing on the MegaMek Team servers right now, re
 |raliasraiders.ca |3058|0.51.01.15|2048M - Regimental? |[RR] Sierra Invenio|<span class="restart" data-utc="05:00" data-weekday="0">Sundays, 05:00 UTC</span>| |
 |raliasraiders.ca |3062|0.51.01.15|2048M - Regimental? |[RR] Sierra Invenio|<span class="restart" data-utc="05:00" data-weekday="0">Sundays, 05:00 UTC</span>| |
 |raliasraiders.ca |3067|0.51.01.15|2048M - Regimental? |[RR] Sierra Invenio|<span class="restart" data-utc="05:00" data-weekday="0">Sundays, 05:00 UTC</span>| |
-|raliasraiders.ca |3081|0.51.01.15|2048M - Regimental? |[RR] Sierra Invenio|<span class="restart" data-utc="05:00" data-weekday="0">Sundays, 05:00 UTC</span>| |
 |raliasraiders.ca |3071|0.51.01.15|2048M - Regimental? |[RR] Sierra Invenio|<span class="restart" data-utc="05:00" data-weekday="0">Sundays, 05:00 UTC</span>| |
+|raliasraiders.ca |3081|0.51.01.15|2048M - Regimental? |[RR] Sierra Invenio|<span class="restart" data-utc="05:00" data-weekday="0">Sundays, 05:00 UTC</span>| |
 |raliasraiders.ca |3151|0.51.01.15|2048M - Regimental? |[RR] Sierra Invenio|<span class="restart" data-utc="05:00" data-weekday="0">Sundays, 05:00 UTC</span>| |
 |[megamek.lynxx-it.de](https://megamek.lynxx-it.de/backup/2346/)                 |2346|0.51.01.15|2048M - Regimental |[Hutti (LynX-IT)](https://megamek.lynxx-it.de/)|<span title="No set restart time. A daily system update at 03:48 Germany time restarts the server only if an update needs it.">Updates only</span>| |
 |[megamek.lynxx-it.de](https://megamek.lynxx-it.de/backup/2348/)                 |2348|0.51.01.15|2048M - Regimental |[Hutti (LynX-IT)](https://megamek.lynxx-it.de/)|<span title="No set restart time. A daily system update at 03:48 Germany time restarts the server only if an update needs it.">Updates only</span>| |
