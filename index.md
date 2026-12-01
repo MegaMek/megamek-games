@@ -58,7 +58,7 @@ The Status column shows who is playing on the MegaMek Team servers right now, re
 |||*Experimental*|||||
 |||No public Experimental servers right now|||| |
 |||*Older releases: use that exact version*|||||
-
+|||No public Legacy servers right now|||| |
 
 ## Saved Games
 
